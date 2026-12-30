@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Job - Online Job Portal</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <h1>Online Job Portal</h1>
+
+    <h2>Post a New Job</h2>
+
+    <div id="loginBox">
+
+        <label>Job Title</label><br>
+        <input type="text" id="title"><br><br>
+
+        <label>Company</label><br>
+        <input type="text" id="company"><br><br>
+
+        <label>Location</label><br>
+        <input type="text" id="location"><br><br>
+
+        <label>Skills</label><br>
+        <input type="text" id="skills"><br><br>
+
+        <label>Salary</label><br>
+        <input type="text" id="salary"><br><br>
+
+        <label>Description</label><br>
+        <textarea id="description"></textarea><br><br>
+
+        <button onclick="postJob()">Post Job</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="../js/post-job.js"></script>
+
+</body>
+</html>

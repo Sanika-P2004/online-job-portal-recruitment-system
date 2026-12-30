@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Online Job Portal</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <h1>Online Job Portal</h1>
+
+    <h2>Register</h2>
+
+    <div id="loginBox">
+
+        <label>Name</label><br>
+        <input type="text" id="name"><br><br>
+
+        <label>Email</label><br>
+        <input type="email" id="email"><br><br>
+
+        <label>Password</label><br>
+        <input type="password" id="password"><br><br>
+
+        <label>Role</label><br>
+
+        <select id="role">
+            <option value="JOB_SEEKER">Job Seeker</option>
+            <option value="RECRUITER">Recruiter</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="register()">Register</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="../js/register.js"></script>
+
+</body>
+</html>
